@@ -24,8 +24,8 @@ Simulated Datasets: The main execution initializes distinct regional profiles—
 Clone the repository:
 
 Bash
-git clone https://github.com/njoroge712/multi-variable-equity-scoring.git
-cd multi-variable-equity-scoring
+git clone https://github.com/njoroge712/multi-variable-equity-system.git
+cd multi-variable-equity-system
 Compile the code:
 
 Bash
