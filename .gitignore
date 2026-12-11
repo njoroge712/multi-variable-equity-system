@@ -1,0 +1,4 @@
+equity_scorer
+test_equity
+*.o
+*.exe
