@@ -113,3 +113,6 @@ Status: Priority Allocation Required
 Calculated Equity Score: 78.00 / 100.00
 Status: Resource Stable
 ```
+
+## License
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
