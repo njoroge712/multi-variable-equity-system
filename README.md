@@ -12,6 +12,14 @@ The algorithm normalizes and balances three critical metrics:
 - Infrastructure Access Score (40% Weight): Evaluates current access to roads, water, power, and digital connectivity.
 - Population Density Ratio (20% Weight): Assesses the strain on existing infrastructure; high population density coupled with low resources heavily penalizes the final equity score.
 
+### Bounds and Status Bands
+- Each part of the score is capped at its own weight: incomes of 10,000 or more earn the full 40 points, and density ratios of 1.0 or less earn the full 20.
+- Inputs that can't be scored (negative income, infrastructure outside 1–10, or a density of 0 or less) are flagged as invalid; they are not given a score.
+- The status comes from the score itself:
+  - Below 40: Priority Allocation Required
+  - 40 to 69.99: Monitor - Moderate Need
+  - 70 and above: Resource Stable
+
 ## Technical Implementation
 The project is built entirely in C to demonstrate efficient data structuring, memory optimization, and functional programming.
 
